@@ -7,6 +7,51 @@
 </head>
 <body>
     <h1>Взаємодіє JavaScript з елементами HTML</h1>
-    
+
+    <input type="number" id="num1" />
+    +
+    <input type="number" id="num2" />
+
+    <button onclick="sum()">=</button>
+    <button onclick="minus()">-</button>
+    <button onclick="divide()">/</button>
+    <button onclick="multiply()">*</button>
+    <button onclick="power()">**</button>
+
+    <span id="result"></span>
+
+    <p></p>
+
+    <script>
+        function sum() {
+            var x = Number(num1.value);
+            var y = Number(num2.value);
+            result.innerText = `${x} + ${y} = ${x + y}`;
+        }
+
+        function minus() {
+            var x = Number(num1.value);
+            var y = Number(num2.value);
+            result.innerText = `${x} - ${y} = ${x - y}`;
+        }
+
+        function divide() {
+            var x = Number(num1.value);
+            var y = Number(num2.value);
+            result.innerText = `${x} / ${y} = ${x / y}`;
+        }
+
+        function multiply() {
+            var x = Number(num1.value);
+            var y = Number(num2.value);
+            result.innerText = `${x} * ${y} = ${x * y}`;
+        }
+
+        function power() {
+            var x = Number(num1.value);
+            var y = Number(num2.value);
+            result.innerText = `${x} ** ${y} = ${x ** y}`;
+        }
+    </script>
 </body>
 </html>
